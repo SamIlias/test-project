@@ -568,22 +568,6 @@
   resolved "https://registry.yarnpkg.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.52.5.tgz#1657f56326bbe0ac80eedc9f9c18fc1ddd24e107"
   integrity sha512-TAcgQh2sSkykPRWLrdyy2AiceMckNf5loITqXxFI5VuQjS5tSuw3WlwdN8qv8vzjLAUTvYaH/mVjSFpbkFbpTg==
 
-"@sam/datepicker@../datePickerLib/sam-datepicker-v1.0.1.tgz":
-  version "1.0.0"
-  resolved "../datePickerLib/sam-datepicker-v1.0.1.tgz#ab5388fee06c01439c04a6e903f531e2e556a41a"
-  dependencies:
-    react "^19.1.1"
-    react-dom "^19.1.1"
-    styled-components "^6.1.19"
-
-"@sam/datepicker@../datePickerLib/sam-datepicker-v3.0.0.tgz":
-  version "1.0.0"
-  resolved "../datePickerLib/sam-datepicker-v3.0.0.tgz#dfcc0d9d917068007cfef8c774cfb5fe87d5035a"
-  dependencies:
-    react "^19.1.1"
-    react-dom "^19.1.1"
-    styled-components "^6.1.19"
-
 "@types/babel__core@^7.20.5":
   version "7.20.5"
   resolved "https://registry.yarnpkg.com/@types/babel__core/-/babel__core-7.20.5.tgz#3df15f27ba85319caa07ba08d0721889bb39c017"
@@ -1509,6 +1493,15 @@ run-parallel@^1.1.9:
   integrity sha512-5l4VyZR86LZ/lDxZTR6jqL8AFE2S0IFLMP26AbjsLVADxHdhB/c0GUsH+y39UfCi3dzz8OlQuPmnaJOMoDHQBA==
   dependencies:
     queue-microtask "^1.2.2"
+
+sam-datepicker@^1.0.0:
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/sam-datepicker/-/sam-datepicker-1.0.0.tgz#ab9b24cccd0f54fc88eacab4085f0a5e2f96c023"
+  integrity sha512-mOIpLi0gG8BXWj8c4QTZCyjlpDW502ZBHXCZMHMJkAW4APMgZhxfHd3Wj9H9E/VHBRzhO17FTlXPCaaWi23QbQ==
+  dependencies:
+    react "^19.1.1"
+    react-dom "^19.1.1"
+    styled-components "^6.1.19"
 
 scheduler@^0.27.0:
   version "0.27.0"
